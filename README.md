@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Thời gian tới giá trị đầu tiên đang là 43,5 ngày, màu VÀNG (xanh dưới 30, đỏ trên 60).
+- Luật chạy đầu tiên: Luật 2, vì khách P5 chỉ dùng 22% và P4 chỉ dùng 38% số ghế, dưới ngưỡng đỏ 52%; tuần này gọi người ký của P5 trước.
+- Tôi sẽ KHÔNG: giảm giá hay bán thêm ghế cho P4 và P5, vì ghế đang có còn chưa ai dùng thì rẻ hơn cũng vẫn bị bỏ.
